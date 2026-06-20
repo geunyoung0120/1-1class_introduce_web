@@ -1,0 +1,211 @@
+/* 프로필 상세 (제 2화면) */
+
+/* 위에 버튼들 */
+.action-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+/* 메인 프로필 영역 */
+.profile-main{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.profile-card-big {
+    padding: 32px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-photo-big {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FFE6A7 0%, #FFC872 100%);
+    box-shadow: 0 12px 28px rgba(255, 178, 107, 0.3), inset 0 -6px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.profile-name-big {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.badge-student-big {
+    display: inline-block;
+    padding: 6px 18px;
+    background-color: #A7D8DE;
+    color: #2A6F76;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* 정보 그리드 */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    transition: 0.25s;
+}
+
+.info-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(45, 45, 45, 0.12);
+}
+
+.info-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FFE6A7 0%, #FFD076 100%);
+    flex-shrink: 0;
+}
+
+.info-body {
+    flex: 1;
+}
+
+.info-label {
+    font-size: 13px;
+    color: #7A7A7A;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.info-value {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* 자기소개 박스 */
+.about-box {
+    background-color: #FFE6A7;
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 16px rgba(45, 45, 45, 0.06);
+}
+
+.about-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.about-box p {
+    line-height: 1.8;
+    color: #2D2D2D;
+}
+
+/* 친구가 본 나 + 내 사진 */
+.bottom-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.friends-view,
+.my-photos {
+    padding: 24px 28px;
+}
+
+.friend-msg-list {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.friend-msg-list li {
+    display: flex;
+    gap: 12px;
+    padding: 14px 16px;
+    background-color: #FFF9EB;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.friend-msg-list li:hover {
+    transform: translateX(4px);
+}
+
+.msg-author {
+    font-weight: 800;
+    color: #F39B4D;
+    flex-shrink: 0;
+    min-width: 48px;
+}
+
+.msg-text {
+    color: #2D2D2D;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* 내가 올린 사진 */
+.my-photos-row {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.my-photo {
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #EFEFEF 0%, #DADADA 100%);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.my-photo:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 28px rgba(45, 45, 45, 0.12);
+}
+
+.my-photo:nth-child(2n) {
+    background: linear-gradient(135deg, #FFF0C2 0%, #FFE6A7 100%);
+}
+
+.my-photo:nth-child(3n) {
+    background: linear-gradient(135deg, #D7EFF2 0%, #A7D8DE 100%);
+}
+
+/* 화면 작아질때 */
+@media (max-width: 900px) {
+    .profile-main {
+        grid-template-columns: 1fr;
+    }
+    .bottom-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    .profile-photo-big {
+        width: 140px;
+        height: 140px;
+    }
+    .my-photos-row {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

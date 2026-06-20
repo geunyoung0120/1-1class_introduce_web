@@ -1,0 +1,175 @@
+/* 방명록 화면 (제 3화면) */
+
+/* 글쓰기 박스 */
+.write-box{
+    background-color: #FFE6A7;
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+    box-shadow: 0 4px 16px rgba(45, 45, 45, 0.06);
+}
+
+.write-label {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.write-sub {
+    font-weight: 500;
+    color: #7A7A7A;
+    font-size: 13px;
+    margin-left: 4px;
+}
+
+.write-row {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+}
+
+.write-content {
+    flex: 1;
+    min-height: 92px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+    transition: 0.2s;
+}
+
+.write-content:focus {
+    box-shadow: 0 0 0 4px rgba(255, 178, 107, 0.25);
+}
+
+.write-content::placeholder {
+    color: #B3B3B3;
+}
+
+.write-side {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 200px;
+}
+
+.write-pw {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.write-pw:focus {
+    box-shadow: 0 0 0 4px rgba(255, 178, 107, 0.25);
+}
+
+.write-submit {
+    flex: 1;
+    width: 100%;
+    font-size: 15px;
+}
+
+/* 글 목록 */
+.gb-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.gb-entry {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(45, 45, 45, 0.06);
+    padding: 20px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    transition: 0.25s;
+}
+
+.gb-entry:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(45, 45, 45, 0.12);
+}
+
+.gb-entry-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #A7D8DE;
+    flex-shrink: 0;
+}
+
+.gb-entry-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.gb-entry-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.gb-entry-name {
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.gb-entry-date {
+    font-size: 12px;
+    color: #7A7A7A;
+}
+
+.gb-entry-content {
+    color: #2D2D2D;
+    line-height: 1.7;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+.gb-delete {
+    padding: 8px 16px;
+    font-size: 13px;
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+/* 화면 작아질때 */
+@media (max-width: 720px) {
+    .write-row {
+        flex-direction: column;
+    }
+    .write-side {
+        width: 100%;
+        flex-direction: row;
+    }
+    .write-pw {
+        flex: 1;
+    }
+    .write-submit {
+        flex: 0 0 auto;
+        padding: 12px 24px;
+    }
+}
+
+@media (max-width: 500px) {
+    .gb-entry {
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+    .gb-delete {
+        align-self: flex-end;
+    }
+}

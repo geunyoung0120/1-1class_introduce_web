@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/style-login.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="Main.html" class="nav-brand">
+            <span class="nav-logo"></span>
+            상진이와 아이들
+        </a>
+        <div class="nav-menu">
+            <a href="profile.html" class="nav-link">프로필</a>
+            <a href="guestbook.html" class="nav-link">방명록</a>
+            <a href="gallery.html" class="nav-link">갤러리</a>
+            <a href="login.html" class="nav-login">로그인</a>
+        </div>
+    </div>
+
+    <main class="container login-container">
+        <div class="login-card">
+            <h1 class="login-title">로그인</h1>
+
+            <form class="login-form">
+                <div class="login-row">
+                    <label class="login-label" for="login-name">이름</label>
+                    <input class="login-input" type="text" id="login-name" placeholder="홍길동">
+                </div>
+
+                <div class="login-row">
+                    <label class="login-label" for="login-num">번호</label>
+                    <input class="login-input" type="number" id="login-num" placeholder="1 ~ 16 (선생님은 0)">
+                </div>
+
+                <div class="login-row">
+                    <label class="login-label" for="login-pw">비밀번호</label>
+                    <input class="login-input" type="password" id="login-pw" placeholder="비밀번호를 입력하세요">
+                </div>
+
+                <label class="login-keep">
+                    <input type="checkbox">
+                    <span class="login-check"></span>
+                    <span>로그인 유지하기</span>
+                </label>
+
+                <button type="button" class="btn btn-primary login-submit">로그인</button>
+
+                <div class="login-divider"><span>또는</span></div>
+
+                <a href="register.html" class="btn btn-outline login-signup">아직 계정이 없어요 · 회원가입</a>
+
+                <p class="login-help">
+                    비밀번호를 잊으셨나요?
+                    <a href="#" class="login-help-link">'오상진'선생님께 문의하세요</a>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <div class="footer">
+        제작: 김근영<span class="footer-dot">·</span>대덕소프트웨어마이스터고<span class="footer-dot">·</span>1학년 1반
+    </div>
+</body>
+</html>
